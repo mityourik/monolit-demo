@@ -24,3 +24,4 @@
 ## Страницы
 
 - [Главная](https://mityourik.github.io/monolit-demo/index.html.md): Строим дома под ключ в Ставрополе - услуги, построенные дома и контакты. Страница для людей: https://mityourik.github.io/monolit-demo/
+- [Пробная главная основного сайта](https://mityourik.github.io/monolit-demo/v2/index.html.md): черновик, проекты домов, этапы работ, частые вопросы. Страница для людей: https://mityourik.github.io/monolit-demo/v2/
